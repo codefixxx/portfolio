@@ -1,41 +1,36 @@
 # Portfolio
 
-A high-performance personal portfolio website built with Next.js (App Router), TypeScript, GSAP, and procedural WebGL shaders.
+Personal portfolio built with Next.js App Router, TypeScript, GSAP, and WebGL shaders.
 
 ## Overview
 
-- **Design Philosophy:** Minimalist obsidian dark aesthetic, typography with Space Grotesk & Space Mono, and responsive fluid motion.
-- **Visuals:** Custom procedural WebGL vector/flow-field canvas with mouse interaction and zero external asset dependencies.
-- **Motion:** GSAP-driven scroll and entrance choreographies with smooth transitions and reduced-motion fallbacks.
+Dark layout set in Space Grotesk and Space Mono. The background renders a WebGL flow field that reacts to mouse movement without external image assets, and GSAP handles scroll and page transitions with reduced-motion fallbacks.
 
-## Featured Projects
+## Featured projects
 
 ### 1. [Multiagent Research Assistant](https://github.com/codefixxx/Multiagent_Research_Assistant)
-* **Stack:** LangGraph, FastAPI, Redis 8, Playwright, SSE
-* **Live Demo:** [Render Dashboard](https://multiagent-research-assistant-wmli.onrender.com/dashboard)
-* Distributed multi-agent research workflow orchestrating 5 specialized agents via parallel fan-out/fan-in with Redis checkpointers and automated citation verification.
+
+- Stack: LangGraph, FastAPI, Redis 8, Playwright, SSE
+- Live demo: [Render Dashboard](https://multiagent-research-assistant-wmli.onrender.com/dashboard)
+- Distributed research workflow running 5 specialized agents in parallel with Redis checkpointers and citation verification.
 
 ### 2. [PotholeMap](https://github.com/codefixxx/Pothole_map)
-* **Stack:** PostgreSQL, PostGIS, Redis, BullMQ, Node.js, k6
-* **Live Demo:** [Vercel Deployment](https://pothole-map-one.vercel.app/)
-* Full-stack civic-tech platform connecting citizens and municipal authorities with PostGIS spatial routing, 512-dim embedding deduplication, and resilient BullMQ queues.
 
-## Tech Stack
+- Stack: PostgreSQL, PostGIS, Redis, BullMQ, Node.js, k6
+- Live demo: [Vercel Deployment](https://pothole-map-one.vercel.app/)
+- Civic-tech platform connecting citizens and municipal authorities using PostGIS spatial routing, 512-dim embedding deduplication, and BullMQ queues.
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router, Turbopack)
-- **Language:** TypeScript
-- **Styling:** Custom CSS with fluid typography & CSS variables
-- **Motion & Interactions:** GSAP, ScrollTrigger, SplitText
-- **Graphics:** WebGL / OGL procedural shaders
+## Tech stack
 
-## Getting Started
+- [Next.js](https://nextjs.org/) App Router and Turbopack
+- TypeScript
+- Custom CSS with fluid typography and CSS variables
+- GSAP, ScrollTrigger, and SplitText
+- WebGL and OGL shaders
 
-### Prerequisites
+## Getting started
 
-- Node.js 18.17+ or later
-- npm, yarn, pnpm, or bun
-
-### Installation
+Requires Node.js 18.17+ and a package manager such as npm, yarn, pnpm, or bun.
 
 ```bash
 git clone https://github.com/codefixxx/portfolio.git
@@ -43,19 +38,13 @@ cd portfolio
 npm install
 ```
 
-### Development
-
-Run the local development server:
+Run the development server at [http://localhost:3000](http://localhost:3000):
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the portfolio.
-
-### Build & Production
-
-Create an optimized production build:
+Build and start for production:
 
 ```bash
 npm run build

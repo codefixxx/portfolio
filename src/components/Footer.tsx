@@ -13,9 +13,9 @@ export function Footer() {
       <div className="footer__top">
         {/* Left Column: Heading, CTA, and Direct Details */}
         <div className="footer__prompt">
-          <p className="footer__eyebrow">05 // INITIATE COLLABORATION</p>
+          <p className="footer__eyebrow">05 // CONTACT</p>
           <h2 className="footer__heading" data-reveal="up" suppressHydrationWarning>
-            Building intelligent, resilient software systems.
+            Open to AI Engineer and Full-Stack roles.
           </h2>
           <div className="footer__actions" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
             <a
@@ -25,7 +25,7 @@ export function Footer() {
               data-cursor="Connect"
             >
               <span className="cta-button__bg" />
-              <span className="cta-button__text">Initiate Contact →</span>
+              <span className="cta-button__text">Send an email →</span>
             </a>
           </div>
 
@@ -54,7 +54,7 @@ export function Footer() {
           <div className="footer__connect-box" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
             <h3 className="footer__box-title">CHANNELS &amp; PROFILES</h3>
             <p className="footer__box-subtitle">
-              Direct access to production repositories, career trajectory, and direct inbox.
+              Code, work history, and direct email.
             </p>
 
             <div className="footer__social-grid">
@@ -120,9 +120,9 @@ export function Footer() {
           onClick={handleScrollTop}
           className="footer__scroll-top"
           data-magnetic="0.2"
-          aria-label="Return to summit"
+          aria-label="Back to top"
         >
-          <span>Return to Summit ↑</span>
+          <span>Back to top ↑</span>
         </button>
       </div>
     </footer>

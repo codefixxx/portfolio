@@ -122,7 +122,7 @@ export function Header() {
         <div className="mobile-drawer__backdrop" onClick={() => setMenuOpen(false)} />
         <div className="mobile-drawer__content">
           <div className="mobile-drawer__header">
-            <span className="mobile-drawer__dossier">SYSTEM // NAVIGATION</span>
+            <span className="mobile-drawer__dossier">NAVIGATION</span>
             <span className="mobile-drawer__status">
               <span className="pulse-dot" />
               AVAILABLE
@@ -151,7 +151,7 @@ export function Header() {
                   onClick={() => setMenuOpen(false)}
                 >
                   <span className="mobile-nav-num">04</span>
-                  <span className="mobile-nav-label">Initiate Contact</span>
+                  <span className="mobile-nav-label">Email me</span>
                   <span className="mobile-nav-arrow" aria-hidden="true">→</span>
                 </a>
               </li>

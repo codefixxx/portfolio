@@ -4,13 +4,13 @@ export default function NotFound() {
   return (
     <div className="not-found-page">
       <p className="hero__eyebrow" data-intro>
-        TOPOLOGICAL DISCONTINUITY
+        NOT FOUND
       </p>
       <h1 className="not-found__code" data-intro>
         404
       </h1>
       <p className="not-found__msg" data-intro>
-        The requested coordinate does not exist within the active parameter manifold.
+        That route does not exist or has moved.
       </p>
       <Link
         href="/"

@@ -7,8 +7,8 @@ export default function HomePage() {
       {/* ================= HERO ================= */}
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero__meta-top" data-reveal="fade" data-intro suppressHydrationWarning>
-          <span>ENGINEERING DOSSIER // 2026</span>
-          <span>AI ENGINEER · INTELLIGENT SYSTEMS &amp; SOFTWARE</span>
+          <span>PORTFOLIO // 2026</span>
+          <span>AI ENGINEER · SOFTWARE &amp; SYSTEMS</span>
           <span>{site.coordinates}</span>
         </div>
 
@@ -59,15 +59,15 @@ export default function HomePage() {
 
         <div className="hero__footer" data-reveal="fade" data-delay="0.3" data-intro suppressHydrationWarning>
           <div className="hero__stat">
-            <span className="hero__stat-val">APPLIED AI &amp; MULTI-AGENT</span>
-            <span>Building LLM applications, autonomous agent workflows, and practical ML solutions.</span>
+            <span className="hero__stat-val">AI &amp; MULTI-AGENT SYSTEMS</span>
+            <span>LLM apps, agent workflows, and browser-side ML.</span>
           </div>
           <div className="hero__stat">
-            <span className="hero__stat-val">FULL-STACK &amp; INFRASTRUCTURE</span>
-            <span>Scalable APIs, asynchronous pipelines, real-time sync, and production cloud systems.</span>
+            <span className="hero__stat-val">BACKEND &amp; INFRASTRUCTURE</span>
+            <span>APIs, job queues, real-time sync, and Postgres.</span>
           </div>
           <div className="hero__scroll">
-            <span>TRAVERSE SYSTEMS</span>
+            <span>VIEW PROJECTS</span>
             <span aria-hidden="true">↓</span>
           </div>
         </div>
@@ -77,10 +77,10 @@ export default function HomePage() {
       <section id="work" className="works-section" aria-labelledby="works-heading">
         <div className="section-header">
           <h2 id="works-heading" className="section-label" data-reveal="up" suppressHydrationWarning>
-            02 // FEATURED PROJECTS
+            02 // PROJECTS
           </h2>
           <span className="section-meta" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
-            {projects.length} CORE SYSTEMS · LIVE DEMOS &amp; REPOSITORIES
+            {projects.length} PROJECTS · LIVE DEMOS &amp; CODE
           </span>
         </div>
 
@@ -179,10 +179,10 @@ export default function HomePage() {
       <section id="experience" className="experience-section" aria-labelledby="experience-heading">
         <div className="section-header">
           <h2 id="experience-heading" className="section-label" data-reveal="up" suppressHydrationWarning>
-            03 // WORK EXPERIENCE
+            03 // EXPERIENCE
           </h2>
           <span className="section-meta" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
-            {experiences.length} APPOINTMENTS · PRODUCTION IMPACT
+            {experiences.length} ROLES · RECENT WORK
           </span>
         </div>
 
@@ -208,7 +208,7 @@ export default function HomePage() {
               </div>
 
               <div className="exp-col exp-col--tech">
-                <span className="exp-focus-label">FOCUS DOMAIN</span>
+                <span className="exp-focus-label">FOCUS</span>
                 <span className="exp-focus">{exp.focus}</span>
                 <div className="exp-tags">
                   {exp.technologies.map((t) => (
@@ -233,8 +233,8 @@ export default function HomePage() {
 
         <div className="philosophy__right">
           <blockquote className="philosophy__quote" data-split="lines" suppressHydrationWarning>
-            &ldquo;Building impactful AI software means bridging advanced model capabilities with
-            reliable, scalable, and resilient full-stack systems.&rdquo;
+            &ldquo;Most AI demos fail in the plumbing around the model: cold starts, unverified
+            citations, and workers that lose state when they crash.&rdquo;
           </blockquote>
 
           <div data-reveal="up" data-delay="0.15" suppressHydrationWarning>

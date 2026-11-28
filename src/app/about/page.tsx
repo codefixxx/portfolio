@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { site, experiences } from '@/data/site';
 
 export const metadata: Metadata = {
-  title: 'About & Engineering Dossier',
-  description: `Biography, technical capabilities, certifications, and background of ${site.fullName}, AI Engineer.`,
+  title: 'About',
+  description: `Background, technical skills, and experience of ${site.fullName}, AI Engineer.`,
 };
 
 export default function AboutPage() {
@@ -11,18 +11,18 @@ export default function AboutPage() {
     <article className="about-page">
       <header className="about-hero">
         <p className="hero__eyebrow" data-reveal="fade" data-intro suppressHydrationWarning>
-          ENGINEERING PROFILE · AI ENGINEER
+          PROFILE · AI ENGINEER
         </p>
         <h1 className="hero__title" data-split="lines" data-intro suppressHydrationWarning>
-          ABOUT &amp; DOSSIER
+          ABOUT
         </h1>
       </header>
 
       <section className="about-content" aria-label="About Biography and Method">
         <div className="about-text-col">
           <blockquote className="philosophy__quote" data-split="lines" suppressHydrationWarning>
-            &ldquo;Engineering AI systems requires connecting intelligent model capabilities with
-            clean architecture, robust data pipelines, and dependable software execution.&rdquo;
+            &ldquo;Good AI engineering looks a lot like ordinary backend engineering: measure latency,
+            keep state durable, and verify outputs before showing them to a user.&rdquo;
           </blockquote>
 
           {site.bio.map((para, i) => (
@@ -116,13 +116,13 @@ export default function AboutPage() {
       </section>
 
       {/* Work Experience Ledger */}
-      <section className="about-experience" aria-label="Appointments & Experience">
+      <section className="about-experience" aria-label="Experience">
         <div className="section-header">
           <h2 className="section-label" data-reveal="up" suppressHydrationWarning>
-            EXPERIENCE &amp; PRODUCTION APPOINTMENTS
+            EXPERIENCE
           </h2>
           <span className="section-meta" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
-            {experiences.length} ROLES · PROVEN PRODUCTION DELIVERABLES
+            {experiences.length} ROLES
           </span>
         </div>
 

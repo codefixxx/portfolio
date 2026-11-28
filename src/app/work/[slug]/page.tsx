@@ -39,9 +39,9 @@ export default async function ProjectPage({ params }: PageProps) {
     <article className="case-page">
       <header className="case-hero">
         <div className="case-hero__meta" data-reveal="fade" data-intro suppressHydrationWarning>
-          <span>SYSTEM // {String(projectIndex + 1).padStart(2, '0')} OF {String(projects.length).padStart(2, '0')}</span>
-          <span>DOMAIN: {project.client.toUpperCase()}</span>
-          <span>CYCLE: {project.year}</span>
+          <span>PROJECT // {String(projectIndex + 1).padStart(2, '0')} OF {String(projects.length).padStart(2, '0')}</span>
+          <span>TYPE: {project.client.toUpperCase()}</span>
+          <span>YEAR: {project.year}</span>
         </div>
 
         <h1 className="case-hero__title" data-split="lines" data-intro suppressHydrationWarning>
@@ -117,7 +117,7 @@ export default async function ProjectPage({ params }: PageProps) {
       <section className="case-bullets-section" aria-label="Resume Deliverables">
         <div className="case-bullets-container">
           <h2 className="case-section__heading" data-reveal="up" suppressHydrationWarning>
-            Core Implementation &amp; Deliverables
+            What I built
           </h2>
           <ul className="case-bullets-list" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
             {project.bullets.map((b, i) => (
@@ -140,7 +140,7 @@ export default async function ProjectPage({ params }: PageProps) {
       </section>
 
       <nav className="case-next" aria-label="Next Case Study">
-        <span className="case-next__label">CONTINUE SEQUENCE →</span>
+        <span className="case-next__label">NEXT PROJECT →</span>
         <Link
           href={`/work/${nextProject.slug}`}
           className="case-next__title"
