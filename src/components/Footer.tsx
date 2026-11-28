@@ -103,6 +103,22 @@ export function Footer() {
                 </div>
                 <span className="footer__social-arrow" aria-hidden="true">↗</span>
               </a>
+
+              <a
+                href="/Ayush_Mishra_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="footer__social-card"
+                data-magnetic="0.15"
+                data-cursor="Resume"
+              >
+                <div className="footer__social-info">
+                  <span className="footer__social-tag">PDF</span>
+                  <strong className="footer__social-name">Resume</strong>
+                  <span className="footer__social-handle">View or Download</span>
+                </div>
+                <span className="footer__social-arrow" aria-hidden="true">↗</span>
+              </a>
             </div>
           </div>
         </div>

@@ -81,6 +81,19 @@ export function Header() {
               })}
               <li>
                 <a
+                  href="/Ayush_Mishra_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="nav-link"
+                  data-magnetic="0.2"
+                  data-cursor="Resume"
+                >
+                  <span className="nav-link__text">Resume</span>
+                  <span className="nav-link__bracket" aria-hidden="true">[ ]</span>
+                </a>
+              </li>
+              <li>
+                <a
                   href={`mailto:${site.email}`}
                   className="nav-link nav-link--contact"
                   data-magnetic="0.2"
@@ -146,11 +159,24 @@ export function Header() {
               ))}
               <li className="mobile-nav-item">
                 <a
+                  href="/Ayush_Mishra_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mobile-nav-link"
+                  onClick={() => setMenuOpen(false)}
+                >
+                  <span className="mobile-nav-num">04</span>
+                  <span className="mobile-nav-label">Resume</span>
+                  <span className="mobile-nav-arrow" aria-hidden="true">↗</span>
+                </a>
+              </li>
+              <li className="mobile-nav-item">
+                <a
                   href={`mailto:${site.email}`}
                   className="mobile-nav-link mobile-nav-link--accent"
                   onClick={() => setMenuOpen(false)}
                 >
-                  <span className="mobile-nav-num">04</span>
+                  <span className="mobile-nav-num">05</span>
                   <span className="mobile-nav-label">Email me</span>
                   <span className="mobile-nav-arrow" aria-hidden="true">→</span>
                 </a>

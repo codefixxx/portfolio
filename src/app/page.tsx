@@ -54,6 +54,16 @@ export default function HomePage() {
             >
               <span>Email ↗</span>
             </a>
+            <span className="hero__social-sep" aria-hidden="true">·</span>
+            <a
+              href="/Ayush_Mishra_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero__social-link"
+              data-cursor="Resume"
+            >
+              <span>Resume ↗</span>
+            </a>
           </div>
         </div>
 
