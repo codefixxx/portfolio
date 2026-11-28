@@ -1135,6 +1135,7 @@ html:not(.js) #loader,
 
 .live-indicator {
   display: inline-block;
+  flex-shrink: 0;
   width: 6px;
   height: 6px;
   border-radius: 50%;
@@ -2111,6 +2112,10 @@ html:not(.js) #loader,
   gap: 1em;
   align-items: center;
   margin-bottom: calc(var(--u) * 2);
+}
+
+.case-action-bar .cta-button {
+  gap: 0.55em;
 }
 
 .cta-button--outline {
