@@ -23,7 +23,11 @@ export type Project = {
   summary: string;
   liveUrl?: string;
   codeUrl?: string;
-  videoSrc?: string;
+  video?: {
+    webm: string;
+    mp4: string;
+    poster: string;
+  };
   cover: {
     seed: number;
     colors: [string, string, string];
@@ -215,7 +219,11 @@ export const projects: Project[] = [
       'Distributed multi-agent research assistant running 5 specialized agents via parallel fan-out/fan-in, Redis checkpointers, and an automated Citation Validator & RAG Scorer.',
     liveUrl: 'https://multiagent-research-assistant-wmli.onrender.com/dashboard',
     codeUrl: 'https://github.com/codefixxx/Multiagent_Research_Assistant',
-    videoSrc: '/videos/mult_agent.webm',
+    video: {
+      webm: '/videos/mult_agent.webm',
+      mp4: '/videos/mult_agent.mp4',
+      poster: '/videos/mult_agent-poster.webp',
+    },
     cover: {
       seed: 3.42,
       colors: ['#090a0d', '#10b981', '#06b6d4'],
@@ -262,7 +270,11 @@ export const projects: Project[] = [
       'Full-stack civic-tech platform linking citizens and municipal authorities with PostGIS spatial routing, 512-dim embedding duplicate detection, and Redis + BullMQ workers.',
     liveUrl: 'https://pothole-map-one.vercel.app/',
     codeUrl: 'https://github.com/codefixxx/Pothole_map',
-    videoSrc: '/videos/potholemap-launch.webm',
+    video: {
+      webm: '/videos/potholemap-launch.webm',
+      mp4: '/videos/potholemap-launch.mp4',
+      poster: '/videos/potholemap-launch-poster.webp',
+    },
     cover: {
       seed: 8.19,
       colors: ['#090a0d', '#06b6d4', '#10b981'],

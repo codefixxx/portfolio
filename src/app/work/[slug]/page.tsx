@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { site, projects } from '@/data/site';
+import { AutoPlayVideo } from '@/components/AutoPlayVideo';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -98,17 +99,15 @@ export default async function ProjectPage({ params }: PageProps) {
           ))}
         </div>
 
-        {project.videoSrc ? (
+        {project.video ? (
           <div className="case-hero__media">
-            <video
+            <AutoPlayVideo
               className="case-hero__video"
-              src={project.videoSrc}
-              autoPlay
-              muted
-              loop
-              playsInline
-              preload="auto"
-              aria-label={project.cover.alt}
+              webmSrc={project.video.webm}
+              mp4Src={project.video.mp4}
+              poster={project.video.poster}
+              alt={project.cover.alt}
+              eager
             />
           </div>
         ) : (

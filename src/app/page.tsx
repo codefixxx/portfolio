@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { site, projects, experiences } from '@/data/site';
+import { AutoPlayVideo } from '@/components/AutoPlayVideo';
 
 export default function HomePage() {
   return (
@@ -102,17 +103,14 @@ export default function HomePage() {
                 className="project-card__frame-link"
                 data-cursor="Inspect"
               >
-                {project.videoSrc ? (
+                {project.video ? (
                   <div className="project-card__frame">
-                    <video
+                    <AutoPlayVideo
                       className="project-card__video"
-                      src={project.videoSrc}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      preload="auto"
-                      aria-label={project.cover.alt}
+                      webmSrc={project.video.webm}
+                      mp4Src={project.video.mp4}
+                      poster={project.video.poster}
+                      alt={project.cover.alt}
                     />
                   </div>
                 ) : (
