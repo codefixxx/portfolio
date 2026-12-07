@@ -102,18 +102,33 @@ export default function HomePage() {
                 className="project-card__frame-link"
                 data-cursor="Inspect"
               >
-                <div
-                  className="project-card__frame"
-                  data-gl="procedural"
-                  data-seed={project.cover.seed}
-                  data-colors={project.cover.colors.join(',')}
-                >
+                {project.videoSrc ? (
+                  <div className="project-card__frame">
+                    <video
+                      className="project-card__video"
+                      src={project.videoSrc}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      preload="auto"
+                      aria-label={project.cover.alt}
+                    />
+                  </div>
+                ) : (
                   <div
-                    className="gl-fallback"
-                    role="img"
-                    aria-label={project.cover.alt}
-                  />
-                </div>
+                    className="project-card__frame"
+                    data-gl="procedural"
+                    data-seed={project.cover.seed}
+                    data-colors={project.cover.colors.join(',')}
+                  >
+                    <div
+                      className="gl-fallback"
+                      role="img"
+                      aria-label={project.cover.alt}
+                    />
+                  </div>
+                )}
               </Link>
 
               <div className="project-card__info">

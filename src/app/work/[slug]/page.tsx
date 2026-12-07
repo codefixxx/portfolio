@@ -98,19 +98,34 @@ export default async function ProjectPage({ params }: PageProps) {
           ))}
         </div>
 
-        <div
-          className="case-hero__media"
-          data-gl="procedural"
-          data-gl-instant
-          data-seed={project.cover.seed}
-          data-colors={project.cover.colors.join(',')}
-        >
+        {project.videoSrc ? (
+          <div className="case-hero__media">
+            <video
+              className="case-hero__video"
+              src={project.videoSrc}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              aria-label={project.cover.alt}
+            />
+          </div>
+        ) : (
           <div
-            className="gl-fallback"
-            role="img"
-            aria-label={project.cover.alt}
-          />
-        </div>
+            className="case-hero__media"
+            data-gl="procedural"
+            data-gl-instant
+            data-seed={project.cover.seed}
+            data-colors={project.cover.colors.join(',')}
+          >
+            <div
+              className="gl-fallback"
+              role="img"
+              aria-label={project.cover.alt}
+            />
+          </div>
+        )}
       </header>
 
       {/* Resume Deliverables Checklist */}
