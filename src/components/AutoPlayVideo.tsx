@@ -78,8 +78,8 @@ export function AutoPlayVideo({
       preload={eager ? 'auto' : 'none'}
       aria-label={alt}
     >
-      {shouldLoad && webmSrc && <source src={webmSrc} type="video/webm" />}
       {shouldLoad && mp4Src && <source src={mp4Src} type="video/mp4" />}
+      {shouldLoad && webmSrc && <source src={webmSrc} type="video/webm" />}
     </video>
   );
 }

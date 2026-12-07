@@ -220,9 +220,9 @@ export const projects: Project[] = [
     liveUrl: 'https://multiagent-research-assistant-wmli.onrender.com/dashboard',
     codeUrl: 'https://github.com/codefixxx/Multiagent_Research_Assistant',
     video: {
-      webm: '/videos/mult_agent.webm',
-      mp4: '/videos/mult_agent.mp4',
-      poster: '/videos/mult_agent-poster.webp',
+      webm: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/mult_agent.webm',
+      mp4: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/mult_agent.mp4',
+      poster: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/mult_agent-poster.webp',
     },
     cover: {
       seed: 3.42,
@@ -271,9 +271,9 @@ export const projects: Project[] = [
     liveUrl: 'https://pothole-map-one.vercel.app/',
     codeUrl: 'https://github.com/codefixxx/Pothole_map',
     video: {
-      webm: '/videos/potholemap-launch.webm',
-      mp4: '/videos/potholemap-launch.mp4',
-      poster: '/videos/potholemap-launch-poster.webp',
+      webm: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/potholemap-launch.webm',
+      mp4: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/potholemap-launch.mp4',
+      poster: 'https://cdn.jsdelivr.net/gh/codefixxx/portfolio@media-1080p/public/videos/potholemap-launch-poster.webp',
     },
     cover: {
       seed: 8.19,
