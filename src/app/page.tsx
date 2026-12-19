@@ -143,15 +143,6 @@ export default function HomePage() {
                   {project.summary}
                 </p>
 
-                {/* Bullets directly from resume */}
-                <ul className="project-card__bullets" aria-label="Key Engineering Deliverables">
-                  {project.bullets.map((bullet, bIdx) => (
-                    <li key={bIdx} className="project-card__bullet-item">
-                      {bullet}
-                    </li>
-                  ))}
-                </ul>
-
                 <div className="project-card__roles">
                   {project.roles.map((role) => (
                     <span key={role} className="role-tag">
