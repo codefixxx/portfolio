@@ -101,14 +101,8 @@ export const site = {
     coursework: ['Linear Algebra', 'Mathematics for Machine Learning', 'Optimization Theory'],
   } as Education,
   certifications: [
-    {
-      title: 'Google Cloud Gen AI Academy – Hack2Skill',
-      issuer: 'Credential ID: 2025H2S10GENAI-C300079 · Jan. 2026',
-    },
-    {
-      title: 'Deep Learning – NPTEL',
-      issuer: 'Credential ID: NPTEL25CS106S459400681 · Oct. 2025',
-    },
+    { title: 'Google Cloud Gen AI Academy', issuer: 'Hack2Skill · Jan. 2026' },
+    { title: 'Deep Learning', issuer: 'NPTEL · Oct. 2025' },
   ] as Certification[],
   skills: [
     { category: 'Languages', skills: ['Python', 'TypeScript', 'JavaScript', 'SQL'] },
@@ -170,22 +164,37 @@ export const experiences: Experience[] = [
   {
     period: 'Jun. 2026 to Aug. 2026',
     role: 'AI Engineer Intern',
-    organization: 'Infosys Springboard (Internal AI Assessment Platform)',
+    organization: 'Infosys Springboard',
     location: 'Remote',
     focus: 'Conversational Voice AI & On-Device Computer Vision',
     description:
-      'Built a real-time voice interview system with Ultravox and Django tool webhooks, moved face and gaze tracking into the browser with MediaPipe FaceLandmarker (WASM), and replaced per-turn LLM calls with idempotent Celery batch evaluation.',
+      'Built a real-time voice interview system with Ultravox and Django webhooks, moved face and gaze tracking into the browser with MediaPipe WASM, and batched LLM evaluation with Celery.',
     bullets: [
-      'Built a real-time voice interview system (~713ms WebRTC call setup) with Ultravox and Django tool webhooks; a Celery pipeline pre-generates seed topics so calls start with no LLM wait',
-      'Moved face and gaze tracking into the browser with MediaPipe FaceLandmarker (WASM), 473 landmarks sampled every 500ms, removing cloud GPU inference; telemetry streams as JSON snapshots every 2.5s',
-      'Replaced per-turn LLM calls with thread-level Celery batch evaluation, made safe with idempotent DB locks (select_for_update); Postgres at 30ms p50 / 45ms p95; 57/57 tests plus Playwright E2E',
+      'Built a real-time voice interview system (~713ms WebRTC setup) with Ultravox, Django webhooks, and Celery seed pre-generation',
+      'Moved face and gaze tracking into the browser with MediaPipe WASM (473 landmarks), removing cloud GPU inference',
+      'Batched multi-turn LLM evaluation with Celery and idempotent DB locks (30ms p50 / 45ms p95 Postgres, 57/57 tests)',
     ],
     technologies: ['WebRTC', 'Ultravox', 'Django', 'MediaPipe WASM', 'Celery', 'PostgreSQL', 'Playwright'],
   },
   {
+    period: 'Jul. 2026 to Oct. 2026',
+    role: 'Open Source Contributor',
+    organization: 'Tenali, Adaptive Math Learning Platform',
+    location: 'Remote',
+    focus: 'DAG Learning Paths & Centralized Validation Engine',
+    description:
+      'Designed DAG learning paths across 69 modules and 104 prerequisite edges, added fetch-interceptor quiz telemetry, and built a math parsing and validation engine tested with Vitest.',
+    bullets: [
+      'Designed DAG learning paths with Kahn’s topological sort across 69 modules and 104 prerequisite edges with an SVG roadmap UI',
+      'Added fetch-interceptor telemetry to track quiz performance across legacy micro-apps without modifying backend APIs',
+      'Built a shared math parser and validator (fractions, mixed numbers, scientific notation, coordinates) with 11/11 Vitest tests',
+    ],
+    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'Vitest', 'SVG'],
+  },
+  {
     period: 'Jan. 2026 to Mar. 2026',
     role: 'Full Stack Developer Intern',
-    organization: 'VLED Lab – Vi-Slides (AI-Powered Classroom Platform)',
+    organization: 'VLED Lab, Vi-Slides AI Classroom Platform',
     location: 'Remote',
     focus: 'TypeScript Backend & Generative AI Classroom Integration',
     description:
@@ -197,21 +206,6 @@ export const experiences: Experience[] = [
     ],
     technologies: ['TypeScript', 'Express', 'Socket.io', 'Google Generative AI', 'MongoDB', 'JWT', 'RBAC'],
   },
-  {
-    period: 'Jul. 2026 to Oct. 2026',
-    role: 'Open Source Contributor',
-    organization: 'Tenali – Adaptive Math Learning Platform',
-    location: 'Remote',
-    focus: 'DAG Learning Paths & Centralized Validation Engine',
-    description:
-      'Designed DAG-based learning paths with Kahn’s topological sort across 69 modules and 104 prerequisite edges, added fetch-interceptor telemetry, and built a shared math parser and validator tested with Vitest.',
-    bullets: [
-      'Designed DAG-based learning paths with Kahn’s topological sort across 69 modules and 104 prerequisite edges; built the React roadmap UI with SVG progress tracking and streak-based mastery detection',
-      'Added fetch-interceptor telemetry to track quiz performance across legacy micro-apps without changing backend APIs',
-      'Built a shared math parser and validator (fractions, mixed numbers, scientific notation, coordinates) with 11/11 Vitest tests, removing false-positive answer checks',
-    ],
-    technologies: ['React', 'TypeScript', 'Node.js', 'Express', 'Vitest', 'SVG'],
-  },
 ];
 
 export const projects: Project[] = [
@@ -222,7 +216,7 @@ export const projects: Project[] = [
     year: 2026,
     roles: ['LangGraph', 'FastAPI', 'Redis', 'Playwright', 'SSE', 'Docker'],
     summary:
-      'Multi-agent research system (planner, researcher, reviewer, writer) using LangGraph’s Send API for parallel fan-out/fan-in, Redis checkpointing, SSRF-protected 3-tier scraping, and a citation validator.',
+      'Multi-agent research system running 4 specialized agents in parallel via LangGraph Send API, Redis checkpointing, and an automated citation validator.',
     liveUrl: 'https://multiagent-research-assistant-wmli.onrender.com/dashboard',
     codeUrl: 'https://github.com/codefixxx/Multiagent_Research_Assistant',
     video: {
@@ -241,10 +235,10 @@ export const projects: Project[] = [
       { label: 'Verification', value: '212 Automated Tests' },
     ],
     bullets: [
-      'Built a multi-agent research system (planner, researcher, reviewer, writer) using LangGraph’s Send API for parallel fan-out/fan-in; 4-sub-question runs complete in 20.9s via parallel execution vs 29.6s sequential (29% faster E2E)',
-      'Added Redis checkpointing and an idempotency cache (0.5ms hits); verified with worker-crash chaos tests',
-      'Built a 3-tier scraping fallback (HTTPX/Trafilatura → Jina Reader → Playwright) with SSRF protection, plus a citation validator that checks claims against sources and flags dead links',
-      'Encrypted user API keys with AES-256-GCM (per-run AAD binding); SSE streaming under 250ms; 212 automated tests; containerized with Docker and deployed on Render',
+      'Built a 4-agent research pipeline using LangGraph Send API for parallel fan-out/fan-in (20.9s vs 29.6s sequential, 29% faster)',
+      'Added Redis checkpointing and a 0.5ms idempotency cache, verified with worker-crash chaos tests',
+      'Built a 3-tier scraping fallback (HTTPX/Trafilatura → Jina Reader → Playwright) with SSRF protection and citation validation',
+      'Encrypted API keys with AES-256-GCM, <250ms SSE streaming, 212 tests, containerized with Docker on Render',
     ],
     body: [
       {
@@ -272,7 +266,7 @@ export const projects: Project[] = [
     year: 2026,
     roles: ['PostgreSQL', 'PostGIS', 'pgvector', 'Redis', 'BullMQ', 'Node.js', 'k6'],
     summary:
-      'Civic-tech platform linking citizens and municipal officers with PostGIS (ST_Contains) routing, 512-dim CLIP (pgvector HNSW) duplicate detection, Redis + BullMQ queues, and k6 load validation.',
+      'Civic-tech platform linking citizens and municipal officers with PostGIS routing, 512-dim CLIP (pgvector) deduplication, and Redis + BullMQ workers.',
     liveUrl: 'https://pothole-map-one.vercel.app/',
     codeUrl: 'https://github.com/codefixxx/Pothole_map',
     video: {
@@ -291,11 +285,10 @@ export const projects: Project[] = [
       { label: 'Soak & Latency', value: '19ms p95 (90s), 116ms @ 150 VUs' },
     ],
     bullets: [
-      'Built a civic-tech platform linking citizens and municipal officers, with 4-role RBAC, a 5-stage issue lifecycle and audit logging',
-      'Routed reports to the right municipality with PostGIS (ST_Contains) and detected duplicates by combining 512-dim CLIP embeddings (pgvector HNSW) with spatial proximity queries',
-      'Moved image processing, embeddings and notifications to Redis + BullMQ queues with dead-letter retries; 7 rate-limit policies',
-      'Load tested with k6 (local production build): 0 system errors at 841 req/s burst, 116ms p95 at 150 VUs, and 19ms p95 over a 90s soak (5,340 requests)',
-      'Deployed frontend/API on Vercel and BullMQ worker on Render with Upstash Redis; packaged full stack in Docker Compose with GitHub Actions CI',
+      'Built a civic-tech platform with 4-role RBAC, a 5-stage issue lifecycle, and audit logging',
+      'Implemented PostGIS municipal routing (ST_Contains) and duplicate detection with 512-dim CLIP embeddings (pgvector HNSW)',
+      'Offloaded image processing, embeddings, and notifications to Redis + BullMQ queues with 7 API rate-limit policies',
+      'Load tested with k6: 0 errors at 841 req/s burst, 116ms p95 at 150 VUs, and 19ms p95 over a 90s soak',
     ],
     body: [
       {
