@@ -1,15 +1,15 @@
-import { Space_Grotesk, Space_Mono } from 'next/font/google';
+import { Bricolage_Grotesque, Plus_Jakarta_Sans } from 'next/font/google';
 
-export const display = Space_Grotesk({
+export const display = Bricolage_Grotesque({
   subsets: ['latin'],
   variable: '--font-display',
   display: 'swap',
-  weight: ['400', '500', '600', '700'],
+  weight: ['500', '600', '700', '800'],
 });
 
-export const text = Space_Mono({
+export const text = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-body',
   display: 'swap',
-  weight: ['400', '700'],
+  weight: ['400', '500', '600', '700'],
 });

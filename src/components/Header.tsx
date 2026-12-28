@@ -47,20 +47,17 @@ export function Header() {
       <header className="header" role="banner">
         <div className="header__inner">
           <Link href="/" className="header__brand" data-magnetic="0.25">
-            <span className="brand-dot" aria-hidden="true" />
             <span className="brand-name">{site.fullName}</span>
             <span className="brand-role sr-only">{site.role}</span>
           </Link>
 
           <div className="header__telemetry" aria-hidden="true">
             <span className="telemetry-badge">
-              <span className="pulse-dot" />
-              AI ENGINEER · OPEN FOR ROLES
+              AI Engineer · Open to work
             </span>
             <span className="telemetry-coord">{site.location}</span>
           </div>
 
-          {/* Desktop Navigation */}
           <nav className="header__nav" aria-label="Main Navigation">
             <ul className="nav-list">
               {navItems.map((item) => {
@@ -74,7 +71,6 @@ export function Header() {
                       data-magnetic="0.2"
                     >
                       <span className="nav-link__text">{item.label}</span>
-                      <span className="nav-link__bracket" aria-hidden="true">[ ]</span>
                     </Link>
                   </li>
                 );
@@ -89,7 +85,6 @@ export function Header() {
                   data-cursor="Resume"
                 >
                   <span className="nav-link__text">Resume</span>
-                  <span className="nav-link__bracket" aria-hidden="true">[ ]</span>
                 </a>
               </li>
               <li>
@@ -105,7 +100,6 @@ export function Header() {
             </ul>
           </nav>
 
-          {/* Mobile Menu Toggle Button */}
           <button
             type="button"
             className={`header__menu-btn ${menuOpen ? 'is-active' : ''}`}
@@ -123,7 +117,6 @@ export function Header() {
         </div>
       </header>
 
-      {/* Fullscreen Mobile Navigation Drawer */}
       <div
         id="mobile-nav-drawer"
         className={`mobile-drawer ${menuOpen ? 'is-open' : ''}`}
@@ -135,10 +128,9 @@ export function Header() {
         <div className="mobile-drawer__backdrop" onClick={() => setMenuOpen(false)} />
         <div className="mobile-drawer__content">
           <div className="mobile-drawer__header">
-            <span className="mobile-drawer__dossier">NAVIGATION</span>
+            <span className="mobile-drawer__dossier">Menu</span>
             <span className="mobile-drawer__status">
-              <span className="pulse-dot" />
-              AVAILABLE
+              Open to work
             </span>
           </div>
 

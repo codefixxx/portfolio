@@ -11,9 +11,8 @@ export function Footer() {
   return (
     <footer className="footer" role="contentinfo">
       <div className="footer__top">
-        {/* Left Column: Heading, CTA, and Direct Details */}
         <div className="footer__prompt">
-          <p className="footer__eyebrow">05 // CONTACT</p>
+          <p className="footer__eyebrow">Contact</p>
           <h2 className="footer__heading" data-reveal="up" suppressHydrationWarning>
             Open to AI Engineer and Full-Stack roles.
           </h2>
@@ -43,13 +42,11 @@ export function Footer() {
               </a>
             </div>
             <div className="footer__status-badge">
-              <span className="pulse-dot" />
               <span>{site.status}</span>
             </div>
           </div>
         </div>
 
-        {/* Right Column: Structured Channels & Profiles Card */}
         <div className="footer__connect">
           <div className="footer__connect-box" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
             <h3 className="footer__box-title">CHANNELS &amp; PROFILES</h3>
@@ -126,7 +123,7 @@ export function Footer() {
 
       <div className="footer__bottom">
         <div className="footer__colophon">
-          <span>AI Engineer · Next.js · GSAP Ticker · Space Grotesk</span>
+          <span>{site.fullName} · Built with Next.js</span>
         </div>
         <div className="footer__copyright">
           <span>&copy; 2026 {site.fullName}. All rights reserved.</span>

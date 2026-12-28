@@ -40,9 +40,9 @@ export default async function ProjectPage({ params }: PageProps) {
     <article className="case-page">
       <header className="case-hero">
         <div className="case-hero__meta" data-reveal="fade" data-intro suppressHydrationWarning>
-          <span>PROJECT // {String(projectIndex + 1).padStart(2, '0')} OF {String(projects.length).padStart(2, '0')}</span>
-          <span>TYPE: {project.client.toUpperCase()}</span>
-          <span>YEAR: {project.year}</span>
+          <span>Project {projectIndex + 1} of {projects.length}</span>
+          <span>{project.client}</span>
+          <span>{project.year}</span>
         </div>
 
         <h1 className="case-hero__title" data-split="lines" data-intro suppressHydrationWarning>
@@ -61,7 +61,6 @@ export default async function ProjectPage({ params }: PageProps) {
           {project.summary}
         </p>
 
-        {/* Embedded Live Demo and Code Links */}
         <div className="case-action-bar" data-reveal="up" data-delay="0.15" data-intro suppressHydrationWarning>
           {project.liveUrl && (
             <a
@@ -72,7 +71,6 @@ export default async function ProjectPage({ params }: PageProps) {
               data-cursor="Live"
               data-magnetic="0.2"
             >
-              <span className="live-indicator" aria-hidden="true" />
               <span className="cta-button__text">Launch Live Demo ↗</span>
             </a>
           )}
@@ -127,8 +125,7 @@ export default async function ProjectPage({ params }: PageProps) {
         )}
       </header>
 
-      {/* Resume Deliverables Checklist */}
-      <section className="case-bullets-section" aria-label="Resume Deliverables">
+      <section className="case-bullets-section" aria-label="Project Highlights">
         <div className="case-bullets-container">
           <h2 className="case-section__heading" data-reveal="up" suppressHydrationWarning>
             What I built

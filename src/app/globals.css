@@ -15,8 +15,8 @@
   --c-surface: rgba(18, 20, 26, 0.7);
 
   /* Typography */
-  --f-display: var(--font-display), 'Space Grotesk', system-ui, sans-serif;
-  --f-body: var(--font-body), 'Space Mono', monospace, system-ui, sans-serif;
+  --f-display: var(--font-display), 'Bricolage Grotesque', system-ui, sans-serif;
+  --f-body: var(--font-body), 'Plus Jakarta Sans', system-ui, sans-serif;
 
   /* Fluid typography scale (min @ 360px -> max @ 1440px) */
   --t-mega: clamp(2.3rem, 1.2rem + 8.5vw, 11rem);

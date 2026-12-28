@@ -36,7 +36,6 @@ export default function AboutPage() {
             <div className="about-cert-grid">
               {site.certifications.map((cert) => (
                 <div key={cert.title} className="about-cert-card">
-                  <span className="cert-badge">VERIFIED</span>
                   <strong className="about-cert-name">{cert.title}</strong>
                   <span className="about-cert-issuer">{cert.issuer}</span>
                 </div>
@@ -115,7 +114,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Work Experience Ledger */}
       <section className="about-experience" aria-label="Experience">
         <div className="section-header">
           <h2 className="section-label" data-reveal="up" suppressHydrationWarning>

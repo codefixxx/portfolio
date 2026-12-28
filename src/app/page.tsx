@@ -5,18 +5,16 @@ import { AutoPlayVideo } from '@/components/AutoPlayVideo';
 export default function HomePage() {
   return (
     <div className="home-page">
-      {/* ================= HERO ================= */}
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero__meta-top" data-reveal="fade" data-intro suppressHydrationWarning>
-          <span>PORTFOLIO // 2026</span>
-          <span>AI ENGINEER · SOFTWARE &amp; SYSTEMS</span>
-          <span>{site.coordinates}</span>
+          <span>Ayush Mishra</span>
+          <span>New Delhi, India</span>
+          <span>2026</span>
         </div>
 
         <div className="hero__center">
           <p className="hero__eyebrow" data-reveal="up" data-intro suppressHydrationWarning>
-            <span className="brand-dot" aria-hidden="true" />
-            <span>AI ENGINEER · GENERATIVE AI &amp; FULL-STACK</span>
+            <span>AI Engineer · Full-Stack &amp; Systems</span>
           </p>
 
           <h1 id="hero-title" className="hero__title" data-split="lines" data-intro suppressHydrationWarning>
@@ -84,14 +82,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ================= SELECTED PROJECTS ================= */}
       <section id="work" className="works-section" aria-labelledby="works-heading">
         <div className="section-header">
           <h2 id="works-heading" className="section-label" data-reveal="up" suppressHydrationWarning>
-            02 // PROJECTS
+            Projects
           </h2>
           <span className="section-meta" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
-            {projects.length} PROJECTS · LIVE DEMOS &amp; CODE
+            {projects.length} selected builds
           </span>
         </div>
 
@@ -151,7 +148,6 @@ export default function HomePage() {
                   ))}
                 </div>
 
-                {/* Embedded Live Demo and Code Links */}
                 <div className="project-card__actions">
                   {project.liveUrl && (
                     <a
@@ -161,7 +157,6 @@ export default function HomePage() {
                       className="project-action-btn project-action-btn--live"
                       data-cursor="Live"
                     >
-                      <span className="live-indicator" aria-hidden="true" />
                       Live Demo ↗
                     </a>
                   )}
@@ -189,14 +184,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ================= WORK EXPERIENCE ================= */}
       <section id="experience" className="experience-section" aria-labelledby="experience-heading">
         <div className="section-header">
           <h2 id="experience-heading" className="section-label" data-reveal="up" suppressHydrationWarning>
-            03 // EXPERIENCE
+            Experience
           </h2>
           <span className="section-meta" data-reveal="up" data-delay="0.1" suppressHydrationWarning>
-            {experiences.length} ROLES · RECENT WORK
+            {experiences.length} roles
           </span>
         </div>
 
@@ -237,11 +231,10 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ================= TECHNICAL SKILLS & EDUCATION ================= */}
       <section className="philosophy-section" aria-labelledby="skills-heading">
         <div className="philosophy__left">
           <h2 id="skills-heading" className="section-label" data-reveal="up" suppressHydrationWarning>
-            04 // TECHNICAL SKILLS &amp; CERTS
+            Skills &amp; Background
           </h2>
         </div>
 
@@ -259,7 +252,6 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Technical Skills Stack Breakdown */}
           <div className="skills-stack-grid" data-reveal="up" data-delay="0.2" suppressHydrationWarning>
             {site.skills.map((cat) => (
               <div key={cat.category} className="skill-category-card">
@@ -275,14 +267,12 @@ export default function HomePage() {
             ))}
           </div>
 
-          {/* Certifications & Education Bar */}
           <div className="credentials-row" data-reveal="up" data-delay="0.25" suppressHydrationWarning>
             <div className="credential-card">
               <span className="credential-label">CERTIFICATIONS</span>
               <div className="credential-items">
                 {site.certifications.map((cert) => (
                   <div key={cert.title} className="cert-item">
-                    <span className="cert-badge">VERIFIED</span>
                     <strong className="cert-title">{cert.title}</strong>
                     <span className="cert-issuer">{cert.issuer}</span>
                   </div>
